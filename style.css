@@ -261,3 +261,25 @@ footer .spacer {
     font-size: 16px;
   }
 }
+
+/* ---- Google Play badge ---- */
+
+/* The picture carries its own clear space, so it is pulled out to line up with the text. */
+.play-badge {
+  display: inline-block;
+  margin: -4px 0 -8px -13px;
+  border: 0;
+  text-decoration: none;
+}
+
+.play-badge img {
+  display: block;
+  width: 210px;
+  height: auto;
+}
+
+.legal {
+  color: var(--dim);
+  font-size: 13px;
+  margin: 48px 0 0;
+}
